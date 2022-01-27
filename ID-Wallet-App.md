@@ -1,8 +1,7 @@
-
-#iOS
+# iOS
 
 General information about the ID Wallet iOS app
 
-#Android
+# Android
 
 General information about the ID Wallet android app
