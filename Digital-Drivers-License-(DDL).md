@@ -1,0 +1,1 @@
+some general information about ddl
